@@ -1,0 +1,6 @@
+{
+  "name": "Vespera Archive",
+  "description": "Curated contemporary photography gallery with responsive editorial layout, tonal film filters, and interactive darkroom lightbox navigation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
